@@ -1,4 +1,4 @@
-# Projet 1 — Recherche de chemin
+# Projet 1  Recherche de chemin
 
 Projet du cours DevMobil (HEIG-VD). Un terrain de cavernes est généré par un automate cellulaire, puis un personnage rejoint la case choisie au clic ou au toucher en contournant les murs. Le chemin est calculé par un parcours en largeur (BFS) et le trajet est animé avec des tweens et `lerp`.
 
