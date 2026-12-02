@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recherche de chemin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Recherche de chemin</h1>
+    <div class="controls">
+      <button id="new-terrain" type="button">Nouveau terrain</button>
+      <button id="toggle-flow" type="button">Afficher / masquer le flot</button>
+      <button id="next-theme" type="button">Changer de thème</button>
+    </div>
+  </header>
+  <canvas id="stage" width="960" height="624"></canvas>
+  <p class="hint">Clique ou touche une case libre pour y envoyer l'aventurier. Trouve l'escalier pour descendre au niveau suivant.</p>
+
+  <script src="js/lib/mainloop.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
